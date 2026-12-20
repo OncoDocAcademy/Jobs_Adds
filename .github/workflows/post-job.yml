@@ -1,8 +1,11 @@
 name: post-job
 
 on:
+  push:
+    paths:
+      - posts.json
   schedule:
-    - cron: '30 9 * * *'   # 12:30 Riyadh, once daily
+    - cron: '40 * * * *'   # hourly fallback
   workflow_dispatch:
 
 concurrency:
