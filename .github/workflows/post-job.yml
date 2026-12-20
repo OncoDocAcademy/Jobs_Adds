@@ -1,0 +1,25 @@
+name: post-job
+
+on:
+  schedule:
+    - cron: '30 9 * * *'   # 12:30 Riyadh, once daily
+  workflow_dispatch:
+
+concurrency:
+  group: post-job
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post next pending medical job to Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT: '@Jobs_adds'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/post_next_job.py
