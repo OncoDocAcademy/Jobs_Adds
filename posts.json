@@ -27,7 +27,7 @@
   },
   {
    "id": "2026-12-20-fakeeh-infectious-disease-consultant",
-   "text": "Infectious Disease Consultant — Dr Soliman Fakeeh Hospital (Fakeeh Care Group), Jeddah\nFull-time · Doctors\nRequirements: structured training in the specialty at a recognized medical center; experience per Saudi Commission for Health Specialities; SCFHS and Ministry of Health Saudi licence\nhttps://fca.fakeeh.care/career-vacancy/infectious-disease-consultant",
+   "text": "Infectious Disease Consultant — Dr Soliman Fakeeh Hospital (Fakeeh Care Group), Jeddah\nFull-time · Doctors\nRequirements: structured training in the specialty at a recognized medical center; experience per Saudi Commission for Health Specialties; SCFHS and Ministry of Health Saudi licence\nhttps://fca.fakeeh.care/career-vacancy/infectious-disease-consultant",
    "source": "Fakeeh Care careers",
    "posted": true,
    "posted_at": "2026-12-20T14:46:01Z",
@@ -43,7 +43,7 @@
   },
   {
    "id": "2026-12-21-kfshrc-consultant-pediatric-cardiology",
-   "text": "CONSULTANT, PEDIATRIC CARDIOLOGY — King Faisal Specialist Hospital & Research Centre, Jeddah\nPediatric Cardiology Section · Consultant level, full-time · Apply by 29 March 2027\nRequirement: accredited medical school, Arab American Board certification or UK/Canada membership or fellowship (or equivalent), 7 years of training and experience in the subspecialty.\nhttps://www.kfshrc.edu.sa/en/careers/jobs-listing/job?id=joben160745",
+   "text": "CONSULTANT, PEDIATRIC CARDIOLOGY — King Faisal Specialist Hospital & Research Centre, Jeddah\nPediatric Cardiology Section · Consultant level, full-time ·- Apply by 29 March 2027\nRequirement: accredited medical school, Arab American Board certification or UK/Canada membership or fellowship (or equivalent), 7 years of training and experience in the subspecialty.\nhttps://www.kfshrc.edu.sa/en/careers/jobs-listing/job?id=joben160745",
    "source": "KFSH&RC careers",
    "posted": true,
    "posted_at": "2026-12-21T05:46:44Z",
@@ -360,6 +360,12 @@
    "posted": true,
    "posted_at": "2027-01-01T15:48:44Z",
    "message_id": 49
-  }
+  },
+ {
+  "id": "2027-01-02-danat-al-emarat-consultant-pediatric-intensive-care",
+  "text": "Consultant, Pediatric Intensive Care — Danat Al Emarat Hospital for Women & Children (M42), Abu Dhabi\nPediatric Intensive Care · Consultant level, full-time · Posted 1 Jan 2027\nRequirement: MBBS, MBChB or equivalent; consultant qualification recognised under UAE PQR (American Board, Canadian Fellowship, CCT/CCST, European Board, Arab Board or equivalent); minimum 3 years as Consultant Pediatric Intensive Care after board certification; valid DOH Consultant licence or eligibility; BLS, PALS and ACLS preferred.\nhttps://www.linkedin.com/jobs/view/consultant-pediatric-intensive-care-at-danat-al-emarat-hospital-for-women-children-4505738334",
+  "source": "LinkedIn",
+  "posted": false
+ }
  ]
 }
